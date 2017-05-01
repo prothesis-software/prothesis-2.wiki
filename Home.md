@@ -4,4 +4,5 @@
 - [Time Log](https://drive.google.com/open?id=15eyw9dr92sXszQiZmykGZ_zq9qx5a9fEklY8DxAB5Kc)
 
 ## Other Links
-- [JCP-group](https://github.com/egeldenhuys/jcp-group) - JCP admin repo
+- [waffle.io](https://waffle.io/egeldenhuys/prothesis-2/join)
+- [JCP-group repo](https://github.com/egeldenhuys/jcp-group) - JCP admin repo
