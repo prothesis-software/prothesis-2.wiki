@@ -1,6 +1,6 @@
 ## node install.js fails
 ### Solution (in progress)
-`npm i -g npm`
+`sudo npm i -g npm`
 
 ### Error
 ```
