@@ -1,7 +1,8 @@
-## electron@1.6.8 postinstall: `node install.js`
+## Failed at the electron@1.6.8 postinstall script 'node install.js'.
 ### Solution (in progress)
 - Update npm
     - `sudo npm i -g npm`
+- Try `npm install` again
 
 ### Error
 ```
