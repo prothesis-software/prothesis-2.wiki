@@ -1,10 +1,11 @@
 ## Failed at the electron@1.6.8 postinstall script 'node install.js'.
-### Solution (in progress)
+### Solution
 - Update npm
     - `sudo npm i -g npm`
-- Try `npm install` again
 
-### Error
+<details>
+<summary>Error Log</summary>
+
 ```
 npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@^1.0.0 (node_modules/chokidar/node_modules/fsevents):
 npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.1.1: wanted {"os":"darwin","arch":"any"} (current: {"os":"linux","arch":"x64"})
@@ -26,3 +27,5 @@ npm ERR! Or if that isn't available, you can get their info via:
 npm ERR!     npm owner ls electron
 npm ERR! There is likely additional logging output above.
 ```
+
+</details>
