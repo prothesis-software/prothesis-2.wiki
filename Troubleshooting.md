@@ -1,6 +1,7 @@
-## node install.js fails
+## electron@1.6.8 postinstall: `node install.js`
 ### Solution (in progress)
-`sudo npm i -g npm`
+- Update npm
+    - `sudo npm i -g npm`
 
 ### Error
 ```
