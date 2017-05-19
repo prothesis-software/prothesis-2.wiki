@@ -1,4 +1,5 @@
 #### Career Guidance
-![career-guidance](images/career-guidance.jpg)
+[![career-guidance](images/career-guidance.jpg)](images/career-guidance.jpg)
+
 #### Mission
-![mission](images/mission.jpg)
+[![mission](images/mission.jpg)](images/mission.jpg)
