@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Prothesis 1 Screens](Prothesis-1)
 - **[\[Client Documents\]](Client-Documents)**
     - [New Ideas For Software](New-Ideas-For-Software)
     - [Career Orientation Quest](Career-Orientation-Quest)
