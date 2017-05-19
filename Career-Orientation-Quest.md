@@ -1,5 +1,3 @@
-# CAREER ORIENTATION QUEST 
-
 ### A: Language & Communication
 - Writing for a newspaper 
 - Doing translations 
