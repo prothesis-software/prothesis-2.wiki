@@ -1,2 +1,5 @@
 - [Home](Home)
 - [Client Documents](Client-Documents)
+- **Resources**
+    - [Electron Hello World](Electron-Hello-World)
+    - [Troubleshooting](Troubleshooting)
