@@ -5,6 +5,8 @@ baseName=${1##*/}
 indexFileName="$baseName.md"
 indexFile="$1/$indexFileName"
 
+fileIcon='![img](https://drive.google.com/uc?export=download&id=0Bx-d6G8hYwBPYllXOTdBME9qSHc)'
+
 echo -n "" > $indexFile
 
 for f in $1/*
@@ -17,7 +19,7 @@ do
 
     if [ $ext = 'md' ]
     then
-        pageTitle=$(echo $wikiLink | tr - " ")
+        pageTitle="$fileIcon $(echo $wikiLink | tr - " ")"
     else
         pageTitle=$wikiLink
         wikiLink=$f
