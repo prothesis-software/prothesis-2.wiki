@@ -27,6 +27,6 @@ do
         pageTitle="\\[$pageTitle\\]"
     fi
 
-    echo "- [$pageTitle]($wikiLink)"
+    echo "- [$pageTitle]($wikiLink)" >> $indexFile
 
 done
