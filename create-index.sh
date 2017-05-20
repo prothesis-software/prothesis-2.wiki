@@ -20,6 +20,7 @@ do
         pageTitle=$(echo $wikiLink | tr - " ")
     else
         pageTitle=$wikiLink
+        wikiLink=$f
     fi
 
     if [ -d $f ]
