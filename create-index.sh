@@ -1,11 +1,12 @@
 #!/bin/bash
 
-# Get index file name
 baseName=${1##*/}
 indexFileName="$baseName.md"
 indexFile="$1/$indexFileName"
 
-fileIcon='![img](https://drive.google.com/uc?export=download&id=0Bx-d6G8hYwBPYllXOTdBME9qSHc)'
+fileIcon='![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ)'
+folderIcon='![folder](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNQV9SQXk1bHNnYkU)'
+binaryIcon='![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0)'
 
 echo -n "" > $indexFile
 
@@ -15,21 +16,29 @@ do
     stripPath=${f##*/}
 
     wikiLink=${stripPath%.md}
-    linkTitle=''
+
+    finalIcon=''
+    finalTitle=''
+    finalLink=''
 
     if [ $ext = 'md' ]
     then
-        pageTitle="$fileIcon $(echo $wikiLink | tr - " ")"
+        finalTitle=$(echo $wikiLink | tr - " ")
+        finalIcon=$fileIcon
+        finalLink=$wikiLink
     else
-        pageTitle=$wikiLink
-        wikiLink=$f
+        finalTitle=$stripPath
+        finalLink=$f
+        finalIcon=$binaryIcon
     fi
 
     if [ -d $f ]
     then
-        pageTitle="\\[$pageTitle\\]"
+        finalTitle="\\[$stripPath\\]"
+        finalIcon=$folderIcon
+        finalLink=$wikiLink
     fi
 
-    echo "- [$pageTitle]($wikiLink)" >> $indexFile
+    echo "- [$finalIcon $finalTitle]($finalLink)" >> $indexFile
 
 done
