@@ -11,4 +11,5 @@
     - [Updated Screen Designs](Updated-Screen-Designs)
 - **Resources**
     - [Electron Hello World](Electron-Hello-World)
+    - [Vue Guide](https://vuejs.org/v2/guide/)
     - [Troubleshooting](Troubleshooting)
