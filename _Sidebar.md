@@ -14,3 +14,4 @@
     - [Electron Hello World](Electron-Hello-World)
     - [Vue Guide](https://vuejs.org/v2/guide/)
     - [Troubleshooting](Troubleshooting)
+    - [Vue Youtube Tutorial(https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
