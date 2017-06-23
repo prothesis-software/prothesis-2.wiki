@@ -9,4 +9,7 @@ Please make use of the time log whenever working on the project.
 
 ## Other Links
 - [waffle.io](https://waffle.io/egeldenhuys/prothesis-2)
-- [JCP-group repo](https://github.com/egeldenhuys/jcp-group) - JCP 202 Admin Repo
+
+## Releated Repositories
+- [JCP-group](https://github.com/egeldenhuys/jcp-group) - JCP 202 Admin Repo
+- [prothesis-release](https://github.com/egeldenhuys/prothesis-release) - Public facing Prothesis repo for releases
