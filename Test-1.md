@@ -1,1 +1,7 @@
-apples
+[[_TOC_]]
+
+## Cats
+### Homes
+
+## Dogs
+### Food
