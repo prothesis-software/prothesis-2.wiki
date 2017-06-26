@@ -1,7 +1,6 @@
 - [Home](Home)
-- [Prothesis 1 Screens](Prothesis-1)
-- [Project Breakdown](Project-Breakdown)
-- **[\[Client Documents\]](Client-Documents-Folder)**
-- **[\[Developer Resources\]](Developer-Resources-Folder)**
+- [Prothesis 1 Screens](https://drive.google.com/open?id=0B8kBbwC3rwHNcmtCR3NEdTdqVUE) (Google Drive)
+- [Client Documents](Client-Documents)
+- Developer Resources
     - [Vue Guide](https://vuejs.org/v2/guide/)
     - [Vue Youtube Tutorial](https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
