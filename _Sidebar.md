@@ -1,17 +1,7 @@
 - [Home](Home)
 - [Prothesis 1 Screens](Prothesis-1)
-- [Workflow Notes](Workflow-Notes)
 - [Project Breakdown](Project-Breakdown)
-- **[\[Client Documents\]](Client-Documents)**
-    - [New Ideas For Software](New-Ideas-For-Software)
-    - [Career Orientation Quest](Career-Orientation-Quest)
-    - [Careers For MBTI](Careers-for-MBTI)
-    - [Life Keys](Life-Keys)
-    - [Passion ID Dreams](Passion-ID-Dreams)
-    - [Work Environment](Work-Environment)
-    - [Updated Screen Designs](Updated-Screen-Designs)
-- **Resources**
-    - [Electron Hello World](Electron-Hello-World)
+- **[\[Client Documents\]](Client-Documents-Folder)**
+- **[\[Developer Resources\]](Developer-Resources-Folder)**
     - [Vue Guide](https://vuejs.org/v2/guide/)
-    - [Troubleshooting](Troubleshooting)
     - [Vue Youtube Tutorial](https://www.youtube.com/playlist?list=PLwAKR305CRO_1yAao-8aZiQnBqJeyng4O)
