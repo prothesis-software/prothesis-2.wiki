@@ -1,0 +1,7 @@
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) analysis-1.png](images/prothesis-1/analysis-1.png)
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) analysis-2.png](images/prothesis-1/analysis-2.png)
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) analysis-3.png](images/prothesis-1/analysis-3.png)
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) mission.png](images/prothesis-1/mission.png)
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) passion.png](images/prothesis-1/passion.png)
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) start.png](images/prothesis-1/start.png)
+- [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) work-environment.png](images/prothesis-1/work-environment.png)
