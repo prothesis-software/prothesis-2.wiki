@@ -14,3 +14,4 @@ Thoughts and proposed improvements to the current workflow
     - Need to create a hierarchy using links between documents
 - Can only display markdown (Bad when importing documentation)
 - Need to manually keep track of links to documents when renaming
+ 
