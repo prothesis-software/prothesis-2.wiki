@@ -1,4 +1,3 @@
 - [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) career-guidance.jpg](images/career-guidance.jpg)
 - [![binary](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNbVVZWjFmRjBBbk0) mission.jpg](images/mission.jpg)
 - [![folder](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNQV9SQXk1bHNnYkU) \[prothesis-1-Folder\]](prothesis-1-Folder)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Test 1](Test-1)

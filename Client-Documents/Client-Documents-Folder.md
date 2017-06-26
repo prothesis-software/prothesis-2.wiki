@@ -1,6 +1,5 @@
 - [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Career Orientation Quest](Career-Orientation-Quest)
 - [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Careers for MBTI](Careers-for-MBTI)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Client Documents](Client-Documents)
 - [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Life Keys](Life-Keys)
 - [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) New Ideas For Software](New-Ideas-For-Software)
 - [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Passion ID Dreams](Passion-ID-Dreams)
