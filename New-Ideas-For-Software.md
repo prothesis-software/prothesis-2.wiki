@@ -22,7 +22,7 @@
 ##### Tabs:
 - **External** : MBTI [Carried over to **Theme Analysis** page], Life Keys [Carried over to Theme Analysis page] , Career test results [Carried over to Career Guidance page]
 - Roles: As is [Carried over to Theme Analysis page]
-0 Skills: As is [Carried over to Theme Analysis page]
+- Skills: As is [Carried over to Theme Analysis page]
 - Passion: New assessment Word File: Passion, Id, Dreams [Carried over to Theme Analysis page]
 - Dreams: New assessment Word File: Passion, Id, Dreams [Carried over to Theme Analysis page]
 - People ID: New assessment Word File: Passion, Id, Dreams [Carried over to Theme Analysis page]
