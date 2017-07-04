@@ -7,6 +7,7 @@ Please make use of the [Time Log](https://drive.google.com/open?id=15eyw9dr92sXs
 - [Time Log](https://drive.google.com/open?id=15eyw9dr92sXszQiZmykGZ_zq9qx5a9fEklY8DxAB5Kc)
 - [Schedule](https://drive.google.com/open?id=1ZKtCxHwGjVask3XQkEWxWeAUmiQXAOvH4gdoHWsYSME)
 
-## Releated Repositories
+## Related Repositories
 - [JCP-group](https://github.com/egeldenhuys/jcp-group) - JCP 202 Admin Repo
-- [prothesis-release](https://github.com/egeldenhuys/prothesis-release) - Public facing Prothesis repo for releases
+- [prothesis-software.github.io](https://github.com/prothesis-software/prothesis-software.github.io) - Website for hosting Prothesis Software
+- [Prothesis Software Group](https://github.com/prothesis-software) (Organisation)
