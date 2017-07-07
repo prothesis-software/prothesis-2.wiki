@@ -1,7 +1,10 @@
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Career Orientation Quest](Career-Orientation-Quest)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Careers for MBTI](Careers-for-MBTI)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Life Keys](Life-Keys)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) New Ideas For Software](New-Ideas-For-Software)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Passion ID Dreams](Passion-ID-Dreams)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Updated Screen Designs](Updated-Screen-Designs)
-- [![file](https://drive.google.com/uc?export=download&id=0B8kBbwC3rwHNY1ZZQzF6eGdIWTQ) Work Environment](Work-Environment)
+## Overview
+- [New Ideas For Software](New-Ideas-For-Software)
+
+## GUI Elements
+- [Career Orientation Quest](Career-Orientation-Quest)
+- [Careers for MBTI](Careers-for-MBTI)
+- [Life Keys](Life-Keys)
+- [Passion ID Dreams](Passion-ID-Dreams)
+- [Updated Screen Designs](Updated-Screen-Designs)
+- [Work Environment](Work-Environment)
