@@ -1,5 +1,5 @@
 #### Career Guidance
-[![career-guidance](images/career-guidance.jpg)](images/career-guidance.jpg)
+![career-guidance](https://drive.google.com/uc?export=download&id=0Bx-d6G8hYwBPSGk1alJHN1RfWEE)
 
 #### Mission
-[![mission](images/mission.jpg)](images/mission.jpg)
+![mission](https://drive.google.com/uc?export=download&id=0Bx-d6G8hYwBPakljaWkxbjB1UW8)
