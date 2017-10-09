@@ -1,4 +1,4 @@
-Please make use of the [Time Log](https://drive.google.com/open?id=15eyw9dr92sXszQiZmykGZ_zq9qx5a9fEklY8DxAB5Kc) whenever working on the project.
+Please make use of the [Time Log](https://docs.google.com/a/tuks.co.za/spreadsheets/d/15eyw9dr92sXszQiZmykGZ_zq9qx5a9fEklY8DxAB5Kc/edit?usp=sharing) whenever working on the project.
 
 ## Google Docs
 **Edit Access** for anyone that has the Google Doc links (Less admin, fix if you want)
