@@ -1,10 +1,8 @@
-Please make use of the [Time Log](https://docs.google.com/spreadsheets/d/15eyw9dr92sXszQiZmykGZ_zq9qx5a9fEklY8DxAB5Kc/edit?usp=sharing) whenever working on the project.
+# Home
+This wiki currently contains documentation for implementing Prothesis v2
 
-## Google Docs
-- [JCP Folder](https://drive.google.com/drive/folders/0B8kBbwC3rwHNLUFwaG5tRndGRU0?usp=sharing)
-- [Time Log](https://docs.google.com/spreadsheets/d/15eyw9dr92sXszQiZmykGZ_zq9qx5a9fEklY8DxAB5Kc/edit?usp=sharing)
+----
 
-## Related Repositories
-- [JCP-group](https://github.com/egeldenhuys/jcp-group) - JCP 202 Admin Repo
+### Related Repositories
 - [prothesis-software.github.io](https://github.com/prothesis-software/prothesis-software.github.io) - Website for hosting Prothesis Software
 - [Prothesis Software Group](https://github.com/prothesis-software) (Organisation)
