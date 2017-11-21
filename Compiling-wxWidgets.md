@@ -1,5 +1,3 @@
-# Compiling wxWidgets (Linux)
-
 ## Install Dependencies
 
 ```
