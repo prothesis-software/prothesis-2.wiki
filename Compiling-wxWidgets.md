@@ -2,7 +2,7 @@
 ## Install Dependencies
 
 ```
-sudo pacman -S gcc pkg-config make gtk3 wxgtk3
+sudo pacman -S gcc pkg-config make gtk3
 ```
 
 ## Compile and Install
@@ -28,4 +28,9 @@ mkdir gtk-build-static
 cd gtk-build-static
 ../configure --enable-unicode --with-gtk=3 --disable-shared --prefix=$(pwd)
 make -j4
+```
+
+## Client Dependencies
+```
+sudo pacman -s gtk3 wxgtk3
 ```
