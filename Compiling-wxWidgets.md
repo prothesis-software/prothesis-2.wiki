@@ -1,7 +1,7 @@
 ## Install Dependencies
 
 ```
-sudo pacman -S gcc pkg-config make gtk3
+sudo pacman -S gcc pkg-config make gtk3 wxgtk3
 ```
 
 ## Compile and Install
