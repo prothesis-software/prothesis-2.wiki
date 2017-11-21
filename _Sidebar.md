@@ -1,5 +1,0 @@
-- [Home](Home)
-- [Workflow](Workflow)
-- [Prothesis 1 Screens](https://drive.google.com/open?id=0B8kBbwC3rwHNcmtCR3NEdTdqVUE) (Drive)
-- [\[Client Documents\]](Client-Documents)
-- [\[Developer Resources\]](Developer-Resources)
