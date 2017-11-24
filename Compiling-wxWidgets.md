@@ -28,16 +28,6 @@ make -j4 # use 4 cores
 sudo make install
 ```
 
-#### Static
-```
-mkdir gtk-build-static
-cd gtk-build-static
-
-../configure --enable-unicode --with-gtk=3 --disable-shared --prefix=$(pwd)
-
-make -j4
-```
-
 ### Windows
 #### Additional Dependencies
 ```
