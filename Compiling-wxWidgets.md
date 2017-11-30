@@ -31,7 +31,7 @@ sudo make install
 ### Windows
 #### Additional Dependencies
 ```
-sudo pacman -s mingw-w64-gcc
+sudo pacman -S mingw-w64-gcc
 ```
 
 #### Static
