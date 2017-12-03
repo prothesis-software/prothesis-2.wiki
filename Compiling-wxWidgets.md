@@ -22,7 +22,7 @@ cd wxWidgets-3.0.3
 mkdir gtk-build
 cd gtk-build
 
-../configure --enable-unicode --with-gtk=2
+../configure --disable-unicode --with-gtk=2
 
 make -j4 # use 4 cores
 sudo make install
@@ -38,7 +38,7 @@ sudo pacman -S mingw-w64-gcc
 ```
 mkdir -p msw-static
 cd msw-static
-../configure --prefix=$(pwd) --host=i686-w64-mingw32 --enable-unicode --with-msw --without-subdirs --disable-shared
+../configure --prefix=$(pwd) --host=i686-w64-mingw32 --disable-unicode --with-msw --without-subdirs --disable-shared
 make -j4
 ```
 
