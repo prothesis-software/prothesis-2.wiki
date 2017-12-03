@@ -1,12 +1,12 @@
 ## Dependencies
 
 ```
-sudo pacman -S gcc pkg-config make gtk3
+sudo pacman -S gcc pkg-config make gtk2
 ```
 
 ### Client Dependencies
 ```
-sudo pacman -S gtk3 wxgtk3
+sudo pacman -S gtk2 wxgtk2
 ```
 
 ## Compile and Install
@@ -22,7 +22,7 @@ cd wxWidgets-3.0.3
 mkdir gtk-build
 cd gtk-build
 
-../configure --enable-unicode --with-gtk=3
+../configure --enable-unicode --with-gtk=2
 
 make -j4 # use 4 cores
 sudo make install
