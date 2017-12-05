@@ -35,6 +35,8 @@ cd gtk-build
 
 make -j4 # use 4 cores
 sudo make install
+
+ldconfig /usr/local/lib
 ```
 
 ### Windows
