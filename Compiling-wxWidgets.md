@@ -50,3 +50,7 @@ cd msw-static-build
 ../configure --prefix=$(pwd) --host=i686-w64-mingw32 --disable-unicode --with-msw --without-subdirs --disable-shared
 make -j4
 ```
+#### Fix
+```
+wxWidgets-3.0.3/include/wx/filefn.h:220:74: error: extra ‘;’
+```
