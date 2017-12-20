@@ -15,7 +15,7 @@ Error loading shared librarise: libwx_gtk2_xrc-3.0.so.0:
 ```
 To register the libraries run:
 ```
-sudo ldconfig /usr/local/lib
+ldconfig /usr/local/lib
 ```
 
 ## Compile and Install
