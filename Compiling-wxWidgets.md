@@ -8,14 +8,14 @@ sudo pacman -S gcc pkg-config make gtk2
 ```
 sudo pacman -S gtk2 wxgtk2
 ```
+#### Register Shared Libraries
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib/
+```
 
-After installing wxgtk2 you might have to register the libraries if you get an error such as:
+Otherwise the following error occurs:
 ```
 Error loading shared librarise: libwx_gtk2_xrc-3.0.so.0:
-```
-To register the libraries run:
-```
-ldconfig /usr/local/lib
 ```
 
 ## Compile and Install
