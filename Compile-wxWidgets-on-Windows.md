@@ -1,15 +1,6 @@
-- Windows 8.1 x64
-## MinGW [INCOMPLETE]
-1. [mingw-get-setup.exe](https://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download)
-
-Now execute the following GUI script in the Windows _Make You Click_(TM) shell.
-```
-Install > Wait for done message
-Add C:\minGW\bin\ to PATH
-
-$ mingw32-get mingw32-base mingw32-gcc-g++ mingw32-autotools
-```
-
-## MSYS2 [WIP]
-Install above
-1. http://www.msys2.org/ (x86_64)
+## MSYS2
+1. Download `msys2-x86_64.exe` from [mysys2.org](http://www.msys2.org/)
+2. Install to default location
+3. Run `pacman -S git mingw-w64-x86_x64 p7zip make` in mysys2 shell
+4. `git clone https://github.com/prothesis-software/prothesis-2`
+5. `./build-wxwidgets.sh $HOME win`
