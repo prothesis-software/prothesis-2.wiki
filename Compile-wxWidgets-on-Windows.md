@@ -17,5 +17,10 @@ Check:
 Installation > Apply Changes > Apply > Wait 420s
 ```
 
+### Result
+```
+Cannot download gcc-core
+```
+
 ## mingw-w64
 
