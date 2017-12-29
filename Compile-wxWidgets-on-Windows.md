@@ -4,23 +4,9 @@
 
 Now execute the following GUI script in the Windows _Make You Click_(TM) shell.
 ```
-Install > Continue > Wait 180s
-Continue > Basic Setup
-Check:
-- mingw32-base
-- mingw32-gcc-g++
+Uncheck 'Install GUI components'
+Install > Waut for done message
+Add C:\minGW\bin\ to PATH
 
-All Packages > MinGW
-Check:
-- mingw32-autotools
-
-Installation > Apply Changes > Apply > Wait 420s
+$ mingw32-get mingw32-base mingw32-gcc-g++ mingw32-autotools
 ```
-
-### Result
-```
-Cannot download gcc-core
-```
-
-## mingw-w64
-
