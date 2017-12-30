@@ -48,7 +48,7 @@ sudo pacman -S mingw-w64-gcc
 mkdir -p msw-static-build
 cd msw-static-build
 ../configure --prefix=$(pwd) --host=i686-w64-mingw32 --enable-unicode --with-msw --disable-shared
-make -j4
+make -j$(nrpoc)
 ```
 #### Fix
 ```
