@@ -33,7 +33,7 @@ cd gtk2-build
 
 ../configure --enable-unicode --with-gtk=2
 
-make -j4 # use 4 cores
+make -j$(nproc) # use 4 cores
 sudo make install
 ```
 
