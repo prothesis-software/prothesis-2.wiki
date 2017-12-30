@@ -15,7 +15,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib/
 
 Otherwise the following error occurs:
 ```
-Error loading shared librarise: libwx_gtk2_xrc-3.0.so.0:
+Error loading shared libraries: libwx_gtk2_xrc-3.0.so.0:
 ```
 
 ## Compile and Install
@@ -31,7 +31,7 @@ cd wxWidgets-3.0.3
 mkdir gtk2-build
 cd gtk2-build
 
-../configure --disable-unicode --with-gtk=2
+../configure --enable-unicode --with-gtk=2
 
 make -j4 # use 4 cores
 sudo make install
@@ -47,7 +47,7 @@ sudo pacman -S mingw-w64-gcc
 ```
 mkdir -p msw-static-build
 cd msw-static-build
-../configure --prefix=$(pwd) --host=i686-w64-mingw32 --disable-unicode --with-msw --without-subdirs --disable-shared
+../configure --prefix=$(pwd) --host=i686-w64-mingw32 --enable-unicode --with-msw --disable-shared
 make -j4
 ```
 #### Fix
